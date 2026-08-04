@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio of Harsha Vardhan Govindarajula, a DevOps engineer focused on AWS, Docker, CI/CD, Linux, and automation."
+    />
+    <title>Harsha Vardhan Govindarajula | DevOps Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://unpkg.com/three@0.160.0/build/three.module.js"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <header class="site-header" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="Harsha portfolio home">
+        <span class="brand-mark">HV</span>
+        <span>Harsha Vardhan</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <canvas id="devops-scene" aria-hidden="true"></canvas>
+        <div class="hero-content">
+          <div class="hero-copy">
+            <p class="eyebrow">DevOps Engineer in progress</p>
+            <h1 id="hero-title">Harsha Vardhan Govindarajula</h1>
+            <p class="hero-text">
+              I build practical cloud and automation projects across AWS, Docker,
+              Linux, GitHub Actions, and CI/CD pipelines.
+            </p>
+            <div class="hero-actions" aria-label="Portfolio actions">
+              <a class="button primary" href="#projects">View projects</a>
+              <a class="button ghost" href="https://github.com/Harsha0107">GitHub</a>
+              <a class="button ghost" href="mailto:harshavardhangovindarajula@gmail.com">Email</a>
+            </div>
+          </div>
+
+          <aside class="profile-panel" aria-label="Profile summary">
+            <img
+              src="assets/profile.png"
+              alt="Portrait of Harsha Vardhan Govindarajula"
+              class="profile-photo"
+            />
+            <div>
+              <p class="panel-label">Based in India</p>
+              <p class="panel-title">MCA student at Parul University</p>
+              <p class="panel-text">
+                Focused on scalable deployments, reliable automation, and
+                production-minded DevOps workflows.
+              </p>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="stats-band" aria-label="Portfolio highlights">
+        <div>
+          <span class="stat-value">AWS</span>
+          <span class="stat-label">EC2, S3, VPC, ECR, IAM</span>
+        </div>
+        <div>
+          <span class="stat-value">CI/CD</span>
+          <span class="stat-label">GitHub Actions pipelines</span>
+        </div>
+        <div>
+          <span class="stat-value">Linux</span>
+          <span class="stat-label">Bash automation and monitoring</span>
+        </div>
+      </section>
+
+      <section class="section intro-section" aria-labelledby="summary-title">
+        <div class="section-heading">
+          <p class="eyebrow">Profile</p>
+          <h2 id="summary-title">Cloud deployment, automation, and systems reliability.</h2>
+        </div>
+        <p class="wide-copy">
+          Motivated DevOps engineer with hands-on project experience in AWS,
+          Docker, Linux, GitHub Actions, and CI/CD pipeline development. I enjoy
+          containerizing applications, automating repeatable operations, and
+          making deployments easier to understand and maintain.
+        </p>
+      </section>
+
+      <section class="section projects-section" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <p class="eyebrow">Selected work</p>
+          <h2 id="projects-title">Projects with deployment discipline.</h2>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-topline">
+              <span class="project-kicker">Node.js, Docker, AWS</span>
+              <span class="status-dot"></span>
+            </div>
+            <h3>Notes App CI/CD Pipeline</h3>
+            <p>
+              Built and containerized a full-stack notes app, then automated
+              testing, image builds, ECR pushes, and EC2 deployment with GitHub
+              Actions and Nginx reverse proxy.
+            </p>
+          </article>
+          <article class="project-card">
+            <div class="project-topline">
+              <span class="project-kicker">EC2, Ubuntu, Netdata</span>
+              <span class="status-dot amber"></span>
+            </div>
+            <h3>Simple Monitoring Dashboard</h3>
+            <p>
+              Deployed Netdata on AWS EC2 to monitor CPU, memory, disk, network,
+              and system health, with Bash scripts for installation, testing,
+              cleanup, and validation.
+            </p>
+          </article>
+          <article class="project-card">
+            <div class="project-topline">
+              <span class="project-kicker">Linux, Bash, Git</span>
+              <span class="status-dot green"></span>
+            </div>
+            <h3>Linux Automation Scripts</h3>
+            <p>
+              Automated disk monitoring, backup routines, and log cleanup to
+              improve reliability through proactive Linux maintenance workflows.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section skills-section" id="skills" aria-labelledby="skills-title">
+        <div class="section-heading">
+          <p class="eyebrow">Technical stack</p>
+          <h2 id="skills-title">Tools I use to ship and operate.</h2>
+        </div>
+        <div class="skills-layout">
+          <div class="skill-group">
+            <h3>Cloud</h3>
+            <p>AWS EC2, S3, VPC, ECR, IAM, CloudFormation, CloudWatch, Elastic IP</p>
+          </div>
+          <div class="skill-group">
+            <h3>Automation</h3>
+            <p>Bash, Shell scripting, GitHub Actions, CI/CD pipeline development</p>
+          </div>
+          <div class="skill-group">
+            <h3>Systems</h3>
+            <p>Linux Ubuntu, Docker, Git, GitHub, DNS, TCP/IP, network troubleshooting</p>
+          </div>
+          <div class="skill-group">
+            <h3>Programming</h3>
+            <p>Python, JavaScript basics, Node.js project deployment workflows</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section journey-section" aria-labelledby="journey-title">
+        <div class="section-heading">
+          <p class="eyebrow">Education and certifications</p>
+          <h2 id="journey-title">Learning with a DevOps direction.</h2>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item">
+            <span>2023 - 2027</span>
+            <h3>Integrated Master of Computer Applications</h3>
+            <p>Parul University, Vadodara, Gujarat</p>
+          </div>
+          <div class="timeline-item">
+            <span>Certifications</span>
+            <h3>AWS and DevOps fundamentals</h3>
+            <p>
+              Getting Started with DevOps on AWS, AWS Certified Cloud
+              Practitioner preparation, Generative AI, and AWS Solutions
+              Architecture Job Simulation.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-band" id="contact" aria-labelledby="contact-title">
+        <div>
+          <p class="eyebrow">Open to entry-level DevOps roles</p>
+          <h2 id="contact-title">Let’s build reliable cloud workflows.</h2>
+        </div>
+        <div class="contact-actions">
+          <a class="button primary" href="mailto:harshavardhangovindarajula@gmail.com">Send email</a>
+          <a class="button ghost light" href="https://www.linkedin.com/in/harshavardhangovindarajula">LinkedIn</a>
+          <a class="button ghost light" href="tel:+918309302782">Call</a>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
