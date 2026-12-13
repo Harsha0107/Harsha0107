@@ -8,19 +8,21 @@ I'm looking for **Python backend internships and entry-level roles in India**. [
 
 ## Selected projects
 
-### [Clearline · Complaint tracking](https://github.com/Harsha0107/Online-complient-System)
+[![Clearline — complaint tracking with Python, Django and SQLite](./clearline-3d.svg)](https://github.com/Harsha0107/Online-complient-System)
 
 How can someone check a complaint without calling the help desk? Clearline gives each submission a unique reference and a tracking page. Staff update the status in Django Admin, and the dashboard shows recent complaints and counts by status.
 
 [View the Django views](https://github.com/Harsha0107/Online-complient-System/blob/HEAD/complaints/views.py) · [Explore the data model](https://github.com/Harsha0107/Online-complient-System/blob/HEAD/complaints/models.py)
 
-### [Notes · REST API and deployment](https://github.com/Harsha0107/notes-devops-project)
+[![Notes API — Express, MongoDB, Docker and AWS](./notes-3d.svg)](https://github.com/Harsha0107/notes-devops-project)
 
 I built an Express API to create, list, update and delete notes. Supertest exercises the endpoints against an isolated MongoDB instance. GitHub Actions runs the tests, builds a Docker image and deploys it to AWS EC2.
 
 [Read the API](https://github.com/Harsha0107/notes-devops-project/blob/HEAD/backend/index.js) · [See the tests](https://github.com/Harsha0107/notes-devops-project/blob/HEAD/backend/index.test.js)
 
 ## Tools I use
+
+![A request moves from a client through an API to a database and back](./request-flow.svg)
 
 | Area | Tools |
 | --- | --- |
