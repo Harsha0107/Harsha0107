@@ -6,6 +6,8 @@ I'm an Integrated MCA student at **Parul University**, graduating in May 2027. I
 
 I'm looking for **Python backend internships and entry-level roles in India**. [LinkedIn](https://www.linkedin.com/in/harshavardhangovindarajula/) · [Email me](mailto:harshavardhangovindarajula@gmail.com)
 
+<img src="./walking-bot.svg" width="100%" alt="A little robot walking back and forth" />
+
 ## Selected projects
 
 [![Clearline — complaint tracking with Python, Django and SQLite](./clearline-3d.svg)](https://github.com/Harsha0107/Online-complient-System)
