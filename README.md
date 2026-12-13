@@ -1,6 +1,6 @@
 <img src="./backend.svg" width="100%" alt="Harsha Vardhan Govindarajula — Python Backend Developer. A rotating crystal floats above a server stack." />
 
-## Hi, I'm Harsha 👋
+## ![Hi, I'm Harsha 👋](./hello-title.svg)
 
 I'm an Integrated MCA student at **Parul University**, graduating in May 2027. I build web applications with Python and Django. I like following a request all the way from form validation to the database, then testing what happens when something goes wrong.
 
@@ -8,7 +8,7 @@ I'm looking for **Python backend internships and entry-level roles in India**. [
 
 <img src="./walking-bot.svg" width="100%" alt="A little robot walking back and forth" />
 
-## Selected projects
+## ![Selected projects](./projects-title.svg)
 
 [![Clearline — complaint tracking with Python, Django and SQLite](./clearline-3d.svg)](https://github.com/Harsha0107/Online-complient-System)
 
@@ -22,7 +22,7 @@ I built an Express API to create, list, update and delete notes. Supertest exerc
 
 [Read the API](https://github.com/Harsha0107/notes-devops-project/blob/HEAD/backend/index.js) · [See the tests](https://github.com/Harsha0107/notes-devops-project/blob/HEAD/backend/index.test.js)
 
-## Tools I use
+## ![Tools I use](./tools-title.svg)
 
 ![A request moves from a client through an API to a database and back](./request-flow.svg)
 
